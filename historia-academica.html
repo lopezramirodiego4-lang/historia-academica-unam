@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historia Académica - UNAM</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+      padding-top: 140px; /* Espacio para el header fijo */
+      display: flex;
+      justify-content: center;    /* Centra horizontalmente */
+      align-items: flex-start;    /* Empieza desde arriba */
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      background: white;
+      border: 3px solid #0033a0;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    header {
+      background: linear-gradient(to bottom, #0033a0, #002b80);
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .logo-unam { width: 80px; }
+    .logo-dgae { height: 60px; }
+    .logo-sire { height: 55px; }
+
+    .title {
+      text-align: center;
+      background: #0033a0;
+      color: #ffdf00;
+      padding: 10px;
+      font-size: 24px;
+      font-weight: bold;
+      margin-top: 20px; /* Espacio porque el header está fijo */
+    }
+
+    .date {
+      text-align: right;
+      padding: 5px 20px;
+      background: #fff;
+      color: #333;
+      font-size: 12px;
+    }
+
+    .student-info {
+      padding: 20px;
+      background: #f8f8f8;
+      border-bottom: 2px solid #0033a0;
+    }
+
+    .student-info table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .student-info th {
+      text-align: left;
+      padding: 5px 0;
+      color: #333;
+    }
+
+    .student-info td {
+      padding: 5px 10px;
+    }
+
+    .summary {
+      padding: 15px 20px;
+      background: white;
+      border-bottom: 2px solid #0033a0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .summary-box {
+      background: #0033a0;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      min-width: 200px;
+      text-align: center;
+    }
+
+    .summary-box strong {
+      display: block;
+      font-size: 20px;
+    }
+
+    table.materias {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin: 10px 0;
+    }
+
+    table.materias th {
+      background: #0033a0;
+      color: #ffdf00;
+      padding: 8px;
+      text-align: center;
+    }
+
+    table.materias td {
+      padding: 6px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    table.materias tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+
+    .semestre-title {
+      background: #002b80 !important;
+      color: white;
+      font-weight: bold;
+      text-align: left;
+      padding-left: 10px;
+    }
+
+    .footer-note {
+      padding: 20px;
+      font-size: 12px;
+      text-align: justify;
+      color: #333;
+      background: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Encabezado FIJO con logos -->
+    <header>
+    
+      <div style="text-align:center; flex:1; font-size:14px; line-height:1.3;">
+        UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO<br>
+        SECRETARÍA GENERAL<br>
+        DIRECCIÓN GENERAL DE ADMINISTRACIÓN ESCOLAR<br>
+        SUBDIRECCIÓN DE SISTEMAS DE REGISTRO ESCOLAR<br>
+        SISTEMA INTEGRAL DE ADMINISTRACIÓN ESCOLAR
+      </div>
+
+    </header>
+
+    <div class="title">Historia Académica<br>(Documento no Oficial)</div>
+
+    <div class="date"></div>
+
+    <!-- Datos del alumno -->
+    <div class="student-info">
+      <table>
+        <tr>
+          <th>NÚMERO DE CUENTA:</th><td>325220204</td>
+          <th>NOMBRE:</th><td>TORRES NAVA MIRANDA</td>
+          <th>AÑO DE INGRESO:</th><td>2025</td>
+        </tr>
+        <tr>
+          <th>PLANTEL:</th><td>0031 C.C.H. PLANTEL AZCAPOTZALCO</td>
+          <th>CARRERA:</th><td>502 PLAN DE ESTUDIOS 2273 - CCH BACHILLERATO</th>
+          <th></th><td></td>
+        </tr>
+      </table>
+
+      <div class="summary">
+        <div class="summary-box">
+          AVANCE DE CRÉDITOS<br>
+          <strong>96 de 332</strong> 28.91 %
+        </div>
+        <div class="summary-box">
+          OBLIGATORIAS<br>
+          <strong>96 de 332</strong> 28.91 %
+        </div>
+        <div class="summary-box">
+          OPTATIVAS<br>
+          <strong>0</strong>
+        </div>
+        <div class="summary-box">
+          TOTALES<br>
+          <strong>96 de 332</strong> 28.91 %
+        </div>
+        <div class="summary-box">
+          ASIGNATURAS<br>
+          APROBADAS: <strong>18</strong><br>
+          NO APROBADAS: <strong>0</strong><br>
+          TOTAL: <strong>18</strong>
+        </div>
+        <div class="summary-box">
+          PROMEDIO<br>
+          <strong>7.44</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabla de materias (ejemplo con algunas filas) -->
+    <table class="materias">
+      <thead>
+        <tr>
+          <th>CLAVE</th>
+          <th>PLANTEL</th>
+          <th>ASIGNATURA</th>
+          <th>CRÉDITOS</th>
+          <th>NOMBRE DE LA ASIGNATURA</th>
+          <th>CALIFICACIÓN</th>
+          <th>TIPO DE EXAMEN</th>
+          <th>PERIODO</th>
+          <th>FOLIO</th>
+          <th>ACTA</th>
+          <th>GRUPO</th>
+          <th>ORD</th>
+          <th>EXT</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="semestre-title"><td colspan="13">PRIMER SEMESTRE</td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>MATEMÁTICAS I (ALGEB-GEOM)</td><td>8</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>TALLER DE COMPUTO</td><td>9</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>QUIMICA I</td><td>8</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>HIST.UNIV.MODERNA Y CONTEM I</td><td>10</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1102</td><td>08</td><td>OBL</td><td>TALLER DE LECTURA, REDACCIÓN Y COMUNICACIÓN I</td><td>9</td><td>ORD</td><td>2025-1</td><td>4871027</td><td>115C</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>INGLES I</td><td>8</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>IGUALDAD DE GENERO</td><td>AC</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+        
+        <tr class="semestre-title"><td colspan="13"SEGUNDO SEMESTRE</td></tr>
+        <tr><td>0031</td><td>1201</td><td>10</td><td>OBL</td><td>MATEMÁTICAS II (ALGEB-GEOM)</td><td>6</td><td>ORD</td><td>2025-2</td><td>4949763</td><td>310B</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>QUIMICA II</td><td>6</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>HIST.UNIV.MODERNA Y CONTEM II</td><td>7</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>2</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1102</td><td>08</td><td>OBL</td><td>TALLER DE LECTURA, REDACCIÓN Y COMUNICACIÓN II</td><td>8</td><td>ORD</td><td>2025-1</td><td>4871027</td><td>115C</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>INGLES II</td><td>6</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+
+        <tr class="semestre-title"><td colspan="13">TERCER SEMESTRE</td></tr>
+        <tr><td>0031</td><td>1201</td><td>10</td><td>OBL</td><td>MATEMÁTICAS III (ALGEB-GEOM.A)</td><td>8</td><td>ORD</td><td>2026-1</td><td>4949763</td><td>310B</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1201</td><td>10</td><td>OBL</td><td>FISICA I</td><td>8</td><td>ORD</td><td>2025-2</td><td>4949763</td><td>310B</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>BIOLOGIA I</td><td>9</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>HIST DE MEXICO I</td><td>7</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1102</td><td>08</td><td>OBL</td><td>TALLER DE LECTURA, REDACCIÓN Y COMUNICACIÓN III</td><td>10</td><td>ORD</td><td>2025-1</td><td>4871027</td><td>115C</td><td>1</td><td></td><td></td></tr>
+        <tr><td>0031</td><td>1101</td><td>10</td><td>OBL</td><td>INGLES III</td><td>8</td><td>ORD</td><td>2025-1</td><td>4873401</td><td>1158</td><td>1</td><td></td><td></td></tr>
+
+        
+      </tbody>
+    </table>
+
+    <div class="footer-note">
+      *Esta Historia Académica muestra el registro de las asignaturas inscritas por el alumno o la alumna, así como los promedios y las calificaciones en éstas.<br><br>
+      El promedio oficial de las asignaturas aprobadas se expresará en un Certificado de Estudios Parcial o Íntegro o en una Constancia de Créditos y Promedio, conforme a lo establecido en el plan de estudios y en la Legislación Universitaria.
+    </div>
+
+  </div>
+
+</body>
+</html>
